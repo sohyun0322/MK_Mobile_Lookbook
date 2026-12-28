@@ -1,0 +1,300 @@
+[
+  {
+    "id": "zipup",
+    "name": "BACK LOGO PLAIN KNIT HOODY ZIP UP",
+    "code": "MK269OCD030MGY",
+    "description": "탄탄하고 포근한 조직감의 후드 니트 집업\nMATINKIM 백 로고 디테일 포인트",
+    "price": 218000,
+    "originPrice": 218000,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "colors": [
+      {
+        "name": "BLACK",
+        "hex": "#222222",
+        "stock": {
+          "S": 1,
+          "M": 8
+        },
+        "images": [
+          "images/zipup-black-1.jpg",
+          "images/zipup-black-2.jpg",
+          "images/zipup-black-3.jpg",
+          "images/zipup-black-4.jpg",
+          "images/zipup-black-5.jpg",
+          "images/zipup-black-6.jpg"
+        ]
+      },
+      {
+        "name": "GRAY",
+        "hex": "#d9d9d9",
+        "stock": {
+          "S": 0,
+          "M": 5
+        },
+        "images": [
+          "images/zipup-gray-1.jpg",
+          "images/zipup-gray-2.jpg",
+          "images/zipup-gray-3.jpg",
+          "images/zipup-gray-4.jpg",
+          "images/zipup-gray-5.jpg",
+          "images/zipup-gray-6.jpg"
+        ]
+      }
+    ],
+    "details": "상품 소재 및 세탁 방법은 공식 온라인 스토어를 참고해 주세요.",
+    "delivery": "2~5일 소요",
+    "sizeGuide": "상품별 상세 사이즈는 공식 온라인 스토어를 참고해 주세요."
+  },
+  {
+    "id": "cap",
+    "name": "MATIN BRUSHED REVERSIBLE BEANIE",
+    "code": "MK269OBN004MWH",
+    "description": "헤어리한 소재의 리버서블 비니 볼드한 MATINKIM 로고 디테일 포인트",
+    "price": 78000,
+    "originPrice": 78000,
+    "sizes": [
+      "FREE"
+    ],
+    "colors": [
+      {
+        "name": "BLACK",
+        "hex": "#222222",
+        "stock": {
+          "FREE": 3
+        },
+        "images": [
+          "images/cap-black-1.jpg",
+          "images/cap-black-2.jpg"
+        ]
+      },
+      {
+        "name": "WHITE",
+        "hex": "#f1f1f1",
+        "stock": {
+          "FREE": 7
+        },
+        "images": [
+          "images/cap-white-1.jpg",
+          "images/cap-white-2.jpg"
+        ]
+      }
+    ],
+    "details": "상품 소재 및 세탁 방법은 공식 온라인 스토어를 참고해 주세요.",
+    "delivery": "2~5일 소요",
+    "sizeGuide": "상품별 상세 사이즈는 공식 온라인 스토어를 참고해 주세요."
+  },
+    {
+    "id": "hoodzipup",
+    "name": "MATIN WARM TOUCH HOODY ZIP UP",
+    "code": "MK269OJP334UBB",
+    "description": "기모 쮸리 소재의 후드 집업\n부드럽고 포근한 터치감 디테일 포인트",
+    "price": 158000,
+    "originPrice": 158000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "BLACK",
+        "hex": "#222222",
+        "stock": {
+          "S": 6,
+          "M": 1,
+          "L": 5,
+          "XL": 3
+        },
+        "images": [
+          "images/hoodzipup-black-1.jpg",
+          "images/hoodzipup-black-2.jpg",
+          "images/hoodzipup-black-3.jpg",
+          "images/hoodzipup-black-4.jpg",
+          "images/hoodzipup-black-5.jpg"
+        ]
+      },
+      {
+        "name": "GRAY",
+        "hex": "#d9d9d9",
+        "stock": {
+          "S": 0,
+          "M": 5,
+          "L": 5,
+          "XL": 3
+        },
+        "images": [
+          "images/hoodzipup-gray-1.jpg",
+          "images/hoodzipup-gray-2.jpg",
+          "images/hoodzipup-gray-3.jpg",
+          "images/hoodzipup-gray-4.jpg",
+          "images/hoodzipup-gray-5.jpg"
+        ]
+      }
+    ],
+    "details": "상품 소재 및 세탁 방법은 공식 온라인 스토어를 참고해 주세요.",
+    "delivery": "2~5일 소요",
+    "sizeGuide": "상품별 상세 사이즈는 공식 온라인 스토어를 참고해 주세요."
+  },
+  {
+    "id": "pants",
+    "name": "MATIN WARM TOUCH SWEATPANTS",
+    "code": "MK269OPT336UBB",
+    "description": "기모 쮸리 소재의 스웻 팬츠\n포근한 터치감과 밑단 조절 가능한 디테일 포인트",
+    "price": 148000,
+    "originPrice": 148000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "BLACK",
+        "hex": "#222222",
+        "stock": {
+          "S": 3,
+          "M": 2,
+          "L": 1,
+          "XL": 0
+        },
+        "images": [
+          "images/pants-black-1.jpg",
+          "images/pants-black-2.jpg",
+          "images/pants-black-3.jpg",
+          "images/pants-black-4.jpg",
+          "images/pants-black-5.jpg",
+          "images/pants-black-6.jpg"
+        ]
+      },
+      {
+        "name": "GRAY",
+        "hex": "#f1f1f1",
+        "stock": {
+          "S": 3,
+          "M": 2,
+          "L": 1,
+          "XL": 0
+        },
+        "images": [
+          "images/pants-gray-1.jpg",
+          "images/pants-gray-2.jpg",
+          "images/pants-gray-3.jpg",
+          "images/pants-gray-4.jpg",
+          "images/pants-gray-5.jpg",
+          "images/pants-gray-6.jpg"
+        ]
+      }
+    ],
+    "details": "상품 소재 및 세탁 방법은 공식 온라인 스토어를 참고해 주세요.",
+    "delivery": "2~5일 소요",
+    "sizeGuide": "상품별 상세 사이즈는 공식 온라인 스토어를 참고해 주세요."
+  },
+  {
+    "id": "knit",
+    "name": "MIXED YARN LOGO KNIT PULLOVER",
+    "code": "MK269OPO339UGY",
+    "description": "포근한 헤어리 텍스처의 니트 풀오버\nMATINKIM 로고 디테일 포인트",
+    "price": 118400,
+    "originPrice": 148000,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "GRAY",
+        "hex": "#d9d9d9",
+        "stock": {
+          "S": 0,
+          "M": 5,
+          "L": 5
+        },
+        "images": [
+          "images/knit-gray-1.jpg",
+          "images/knit-gray-2.jpg",
+          "images/knit-gray-3.jpg",
+          "images/knit-gray-4.jpg",
+          "images/knit-gray-5.jpg"
+        ]
+      },
+      {
+        "name": "MINT",
+        "hex": "#d9f1e0",
+        "stock": {
+          "S": 0,
+          "M": 5,
+          "L": 5,
+          "XL": 3
+        },
+        "images": [
+          "images/knit-mint-1.jpg",
+          "images/knit-mint-2.jpg",
+          "images/knit-mint-3.jpg",
+          "images/knit-mint-4.jpg",
+          "images/knit-mint-5.jpg"
+        ]
+      }
+    ],
+    "details": "상품 소재 및 세탁 방법은 추후 입력 예정입니다.",
+    "delivery": "2~5일 소요",
+    "sizeGuide": "실측 사이즈 정보는 추후 입력 예정입니다."
+  },
+  {
+    "id": "bag",
+    "name": "MATIN FLEECE ECO BAG",
+    "code": "MK269OBG078MMX",
+    "description": "포근한 플리스 소재의 에코백\n자연스럽게 처지는 실루엣 디테일 포인트",
+    "price": 78000,
+    "originPrice": 78000,
+    "sizes": [
+      "FREE"
+    ],
+    "colors": [
+      {
+        "name": "MIX",
+        "hex": "#222222",
+        "stock": {
+          "FREE": 3
+        },
+        "images": [
+          "images/bag-mix-1.jpg",
+          "images/bag-mix-2.jpg",
+          "images/bag-mix-3.jpg"
+        ]
+      },
+      {
+        "name": "BROWN",
+        "hex": "#8B4513",
+        "stock": {
+          "FREE": 3
+        },
+        "images": [
+          "images/bag-beige-1.jpg",
+          "images/bag-beige-2.jpg",
+          "images/bag-beige-3.jpg"
+        ]
+      },
+           {
+        "name": "BEIGE",
+        "hex": "#F5F5DC",
+        "stock": {
+          "FREE": 3
+        },
+        "images": [
+          "images/bag-beige-1.jpg",
+          "images/bag-beige-2.jpg",
+          "images/bag-beige-3.jpg"
+        ]
+      }
+    ],
+    "details": "상품 소재 및 세탁 방법은 공식 온라인 스토어를 참고해 주세요.",
+    "delivery": "2~5일 소요",
+    "sizeGuide": "상품별 상세 사이즈는 공식 온라인 스토어를 참고해 주세요."
+  }
+]

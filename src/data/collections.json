@@ -1,0 +1,221 @@
+[
+  {
+    "id": "collection-1",
+    "title": "Collection 1",
+    "cover": "images/collection-1-cover.png",
+    "looks": [
+      {
+        "image": "images/collection-1-1.png",
+        "label": "앞면",
+        "hotspots": [
+          {
+            "productId": "cap",
+            "label": "CAP",
+            "x": 42.55,
+            "y": 11.55,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "zipup",
+            "label": "ZIPUP",
+            "x": 63.13,
+            "y": 36.58,
+            "direction": "right",
+            "line": 21.5
+          }
+        ]
+      },
+      {
+        "image": "images/collection-1-2.png",
+        "label": "측면",
+        "hotspots": [
+          {
+            "productId": "cap",
+            "label": "CAP",
+            "x": 38.55,
+            "y": 9.87,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "zipup",
+            "label": "ZIPUP",
+            "x": 63.13,
+            "y": 36.58,
+            "direction": "right",
+            "line": 21.5
+          }
+        ]
+      },
+      {
+        "image": "images/collection-1-3.png",
+        "label": "뒷면",
+        "hotspots": [
+          {
+            "productId": "cap",
+            "label": "CAP",
+            "x": 38.55,
+            "y": 9.87,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "zipup",
+            "label": "ZIPUP",
+            "x": 63.13,
+            "y": 36.58,
+            "direction": "right",
+            "line": 21.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection-2",
+    "title": "Collection 2",
+    "cover": "images/collection-2-cover.png",
+    "looks": [
+      {
+        "image": "images/collection-2-1.jpg",
+        "label": "앞면",
+        "hotspots": [
+          {
+            "productId": "hoodzipup",
+            "label": "ZIPUP",
+            "x": 38.55,
+            "y": 29.87,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "pants",
+            "label": "PANTS",
+            "x": 63.13,
+            "y": 66.58,
+            "direction": "right",
+            "line": 21.5
+          }
+        ]
+      },
+      {
+        "image": "images/collection-2-2.jpg",
+        "label": "측면",
+        "hotspots": [
+          {
+            "productId": "hoodzipup",
+            "label": "ZIPUP",
+            "x": 38.55,
+            "y": 29.87,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "pants",
+            "label": "PANTS",
+            "x": 63.13,
+            "y": 66.58,
+            "direction": "right",
+            "line": 21.5
+          }
+        ]
+      },
+      {
+        "image": "images/collection-2-3.jpg",
+        "label": "뒷면",
+        "hotspots": [
+         {
+            "productId": "hoodzipup",
+            "label": "ZIPUP",
+            "x": 38.55,
+            "y": 29.87,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "pants",
+            "label": "PANTS",
+            "x": 63.13,
+            "y": 66.58,
+            "direction": "right",
+            "line": 21.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection-3",
+    "title": "Collection 3",
+    "cover": "images/collection-3-cover.png",
+    "looks": [
+      {
+        "image": "images/collection-3-1.jpg",
+        "label": "앞면",
+        "hotspots": [
+          {
+            "productId": "knit",
+            "label": "KNIT",
+            "x": 60.55,
+            "y": 25.87,
+            "direction": "right",
+            "line": 25
+          },
+          {
+            "productId": "bag",
+            "label": "BAG",
+            "x": 27.55,
+            "y": 46.58,
+            "direction": "left",
+            "line": 18
+          }
+        ]
+      },
+      {
+        "image": "images/collection-3-2.jpg",
+        "label": "측면",
+        "hotspots": [
+          {
+            "productId": "knit",
+            "label": "KNIT",
+            "x": 60.55,
+            "y": 25.87,
+            "direction": "right",
+            "line": 25
+          },
+          {
+            "productId": "bag",
+            "label": "BAG",
+            "x": 33.55,
+            "y": 46.58,
+            "direction": "left",
+            "line": 18
+          }
+        ]
+      },
+      {
+        "image": "images/collection-3-3.jpg",
+        "label": "뒷면",
+        "hotspots": [
+          {
+            "productId": "knit",
+            "label": "KNIT",
+            "x": 38.55,
+            "y": 25.87,
+            "direction": "left",
+            "line": 25
+          },
+          {
+            "productId": "bag",
+            "label": "BAG",
+            "x": 70.55,
+            "y": 46.58,
+            "direction": "right",
+            "line": 18
+          }
+        ]
+      }
+    ]
+  }
+]
